@@ -1,5 +1,3 @@
-migration
-
 ## ShellSpec CLI changes
 
 ### `.shellspec` is now mandatory
